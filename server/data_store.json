@@ -1,0 +1,691 @@
+{
+  "company_settings": [
+    {
+      "id": "d8b12855-368b-4d01-ae36-f6854b2c4354",
+      "company_name": "Odoo India",
+      "company_prefix": "OI",
+      "work_start_time": "09:00:00",
+      "work_end_time": "18:00:00",
+      "standard_hours_per_day": 8,
+      "default_pf_rate": 12,
+      "default_pt_rate": 200
+    }
+  ],
+  "departments": [
+    {
+      "id": "f2ec0908-33a9-4ed7-88c5-4693c61857e6",
+      "name": "Engineering",
+      "code": "ENG",
+      "manager_id": null,
+      "created_at": "2026-08-22T06:16:35.279Z"
+    },
+    {
+      "id": "6dd7a1dd-9196-42e1-b82b-c9951eeb3a1f",
+      "name": "Human Resources",
+      "code": "HR",
+      "manager_id": null,
+      "created_at": "2026-08-22T06:16:35.280Z"
+    },
+    {
+      "id": "18e548a2-daee-4899-b6b7-f9f0e336694c",
+      "name": "Sales & Marketing",
+      "code": "SAL",
+      "manager_id": null,
+      "created_at": "2026-08-22T06:16:35.280Z"
+    },
+    {
+      "id": "0436867f-2cf6-4abd-b1d1-281d0b36cf9f",
+      "name": "Finance & Accounts",
+      "code": "FIN",
+      "manager_id": null,
+      "created_at": "2026-08-22T06:16:35.280Z"
+    }
+  ],
+  "designations": [
+    {
+      "id": "3e642999-8263-4f6e-a4ab-5811cf87bcbc",
+      "title": "Lead Software Architect",
+      "department_id": "f2ec0908-33a9-4ed7-88c5-4693c61857e6"
+    },
+    {
+      "id": "bfaa9ad2-9bd9-4147-9bf7-7483afcecac2",
+      "title": "Senior Full-Stack Developer",
+      "department_id": "f2ec0908-33a9-4ed7-88c5-4693c61857e6"
+    },
+    {
+      "id": "e326095c-ab43-408f-953b-2ee624cb0105",
+      "title": "Senior HR Manager",
+      "department_id": "6dd7a1dd-9196-42e1-b82b-c9951eeb3a1f"
+    },
+    {
+      "id": "c95d5657-27ce-4edf-9e13-4520b3ee3010",
+      "title": "Enterprise Account Executive",
+      "department_id": "18e548a2-daee-4899-b6b7-f9f0e336694c"
+    }
+  ],
+  "users": [
+    {
+      "id": "85640ae7-0f50-48aa-8a79-5ffecb49d859",
+      "login_id": "OIADMI20220001",
+      "email": "admin@odooindia.com",
+      "password_hash": "$2a$10$9WhnWKW75xQUxiAlWTyC2euan4jPl0SCv1rIE4WKt/s4pkABd24j.",
+      "role": "SUPER_ADMIN",
+      "must_change_password": false,
+      "is_active": true,
+      "created_at": "2026-08-22T06:16:35.280Z"
+    },
+    {
+      "id": "d3b7e4cb-5377-40c6-acf7-8dfb53272d72",
+      "login_id": "OIHRUS20220002",
+      "email": "hr@odooindia.com",
+      "password_hash": "$2a$10$9WhnWKW75xQUxiAlWTyC2euan4jPl0SCv1rIE4WKt/s4pkABd24j.",
+      "role": "HR_OFFICER",
+      "must_change_password": false,
+      "is_active": true,
+      "created_at": "2026-08-22T06:16:35.280Z"
+    },
+    {
+      "id": "189e0af6-b8ad-486c-aa5c-73b74375f42b",
+      "login_id": "OIJODO20220001",
+      "email": "john.doe@odooindia.com",
+      "password_hash": "$2a$10$9WhnWKW75xQUxiAlWTyC2euan4jPl0SCv1rIE4WKt/s4pkABd24j.",
+      "role": "EMPLOYEE",
+      "must_change_password": false,
+      "is_active": true,
+      "created_at": "2026-08-22T06:16:35.280Z"
+    },
+    {
+      "id": "3c304540-edfb-4f38-9ac6-e3d4e7b9010f",
+      "login_id": "OIJASM20230002",
+      "email": "jane.smith@odooindia.com",
+      "password_hash": "$2a$10$9WhnWKW75xQUxiAlWTyC2euan4jPl0SCv1rIE4WKt/s4pkABd24j.",
+      "role": "EMPLOYEE",
+      "must_change_password": false,
+      "is_active": true,
+      "created_at": "2026-08-22T06:16:35.280Z"
+    },
+    {
+      "id": "8b17deab-dcf6-4721-81a9-778eb9b5b440",
+      "login_id": "OIBOWI20230003",
+      "email": "bob.wilson@odooindia.com",
+      "password_hash": "$2a$10$mQ.4ZWaiiVIFz.pByTKVwOhT6DBJ3nAbwzScD.8iB5WAqqJqmrID6",
+      "role": "EMPLOYEE",
+      "must_change_password": false,
+      "is_active": true,
+      "created_at": "2026-08-22T06:16:35.280Z",
+      "updated_at": "2026-08-22T06:23:12.517Z"
+    },
+    {
+      "id": "79560375-95c9-40cb-8d74-2e81ec68fc3e",
+      "login_id": "OIALWO20260001",
+      "email": "alice.wong@odooindia.com",
+      "password_hash": "$2a$10$o1xPhkCmUYtEJA44koczm.2gDw8BkWE2GFEmUX5haemw7GwpA1ZKe",
+      "role": "EMPLOYEE",
+      "must_change_password": true,
+      "is_active": true,
+      "created_at": "2026-08-22T06:35:55.847Z",
+      "updated_at": "2026-08-22T06:35:55.847Z"
+    }
+  ],
+  "employees": [
+    {
+      "id": "4c003654-1ecb-45f1-8c92-902826675985",
+      "user_id": "85640ae7-0f50-48aa-8a79-5ffecb49d859",
+      "employee_code": "EMP-001",
+      "first_name": "Arthur",
+      "last_name": "Dent",
+      "work_email": "admin@odooindia.com",
+      "work_mobile": "+91 98765 43210",
+      "company_name": "Odoo India",
+      "department_id": "f2ec0908-33a9-4ed7-88c5-4693c61857e6",
+      "designation_id": "3e642999-8263-4f6e-a4ab-5811cf87bcbc",
+      "manager_id": null,
+      "work_location": "Bangalore, India",
+      "avatar_url": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "resume_url": null,
+      "date_of_birth": "1988-04-12",
+      "gender": "Male",
+      "marital_status": "Married",
+      "nationality": "Indian",
+      "residential_address": "Flat 402, Palm Heights, Indiranagar, Bangalore",
+      "personal_email": "arthur.personal@gmail.com",
+      "date_of_joining": "2022-01-10",
+      "bank_name": "HDFC Bank",
+      "bank_account_number": "50100234567890",
+      "bank_ifsc_code": "HDFC0001234",
+      "pan_number": "ABCDE1234F",
+      "uan_number": "100902345678",
+      "is_active": true,
+      "created_at": "2026-08-22T06:16:35.280Z"
+    },
+    {
+      "id": "4fad1bbc-63ec-41a3-aff3-58616c0909c2",
+      "user_id": "d3b7e4cb-5377-40c6-acf7-8dfb53272d72",
+      "employee_code": "EMP-002",
+      "first_name": "Sarah",
+      "last_name": "Connor",
+      "work_email": "hr@odooindia.com",
+      "work_mobile": "+91 98765 43211",
+      "company_name": "Odoo India",
+      "department_id": "6dd7a1dd-9196-42e1-b82b-c9951eeb3a1f",
+      "designation_id": "e326095c-ab43-408f-953b-2ee624cb0105",
+      "manager_id": "4c003654-1ecb-45f1-8c92-902826675985",
+      "work_location": "Bangalore, India",
+      "avatar_url": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80",
+      "resume_url": null,
+      "date_of_birth": "1990-08-23",
+      "gender": "Female",
+      "marital_status": "Single",
+      "nationality": "Indian",
+      "residential_address": "Villa 12, Green Glen, Bellandur, Bangalore",
+      "personal_email": "sarah.c@gmail.com",
+      "date_of_joining": "2022-02-15",
+      "bank_name": "ICICI Bank",
+      "bank_account_number": "001201567890",
+      "bank_ifsc_code": "ICIC0000012",
+      "pan_number": "BCDEF2345G",
+      "uan_number": "100902345679",
+      "is_active": true,
+      "created_at": "2026-08-22T06:16:35.280Z"
+    },
+    {
+      "id": "12484312-3c39-49e7-8c71-733473c29173",
+      "user_id": "189e0af6-b8ad-486c-aa5c-73b74375f42b",
+      "employee_code": "EMP-003",
+      "first_name": "John",
+      "last_name": "Doe",
+      "work_email": "john.doe@odooindia.com",
+      "work_mobile": "+91 99999 11111",
+      "company_name": "Odoo India",
+      "department_id": "f2ec0908-33a9-4ed7-88c5-4693c61857e6",
+      "designation_id": "bfaa9ad2-9bd9-4147-9bf7-7483afcecac2",
+      "manager_id": "4c003654-1ecb-45f1-8c92-902826675985",
+      "work_location": "Bangalore, India",
+      "avatar_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+      "resume_url": "https://storage.supabase.co/resumes/john_doe_resume_2026.pdf",
+      "date_of_birth": "1994-06-15",
+      "gender": "Male",
+      "marital_status": "Single",
+      "nationality": "Indian",
+      "residential_address": "24, 7th Cross, Koramangala 4th Block, Bangalore",
+      "personal_email": "john.dev.updated@gmail.com",
+      "date_of_joining": "2022-05-01",
+      "bank_name": "State Bank of India",
+      "bank_account_number": "304567890123",
+      "bank_ifsc_code": "SBIN0004567",
+      "pan_number": "CDEFG3456H",
+      "uan_number": "100902345680",
+      "is_active": true,
+      "created_at": "2026-08-22T06:16:35.280Z",
+      "updated_at": "2026-08-22T06:48:31.579Z"
+    },
+    {
+      "id": "a1907249-43b4-48e3-bb0b-e543c4a60a1e",
+      "user_id": "3c304540-edfb-4f38-9ac6-e3d4e7b9010f",
+      "employee_code": "EMP-004",
+      "first_name": "Jane",
+      "last_name": "Smith",
+      "work_email": "jane.smith@odooindia.com",
+      "work_mobile": "+91 98765 43213",
+      "company_name": "Odoo India",
+      "department_id": "18e548a2-daee-4899-b6b7-f9f0e336694c",
+      "designation_id": "c95d5657-27ce-4edf-9e13-4520b3ee3010",
+      "manager_id": "4c003654-1ecb-45f1-8c92-902826675985",
+      "work_location": "Bangalore, India",
+      "avatar_url": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80",
+      "resume_url": null,
+      "date_of_birth": "1995-11-30",
+      "gender": "Female",
+      "marital_status": "Married",
+      "nationality": "Indian",
+      "residential_address": "88, Lake View Apts, HSR Layout, Bangalore",
+      "personal_email": "jane.smith95@gmail.com",
+      "date_of_joining": "2023-01-15",
+      "bank_name": "Axis Bank",
+      "bank_account_number": "915010045678901",
+      "bank_ifsc_code": "UTIB0000123",
+      "pan_number": "DEFGH4567I",
+      "uan_number": "100902345681",
+      "is_active": true,
+      "created_at": "2026-08-22T06:16:35.280Z"
+    },
+    {
+      "id": "63332c27-f47f-45d5-a1c5-8f0285b4a586",
+      "user_id": "8b17deab-dcf6-4721-81a9-778eb9b5b440",
+      "employee_code": "EMP-005",
+      "first_name": "Bob",
+      "last_name": "Wilson",
+      "work_email": "bob.wilson@odooindia.com",
+      "work_mobile": "+91 98765 43214",
+      "company_name": "Odoo India",
+      "department_id": "f2ec0908-33a9-4ed7-88c5-4693c61857e6",
+      "designation_id": "bfaa9ad2-9bd9-4147-9bf7-7483afcecac2",
+      "manager_id": "4c003654-1ecb-45f1-8c92-902826675985",
+      "work_location": "Bangalore, India",
+      "avatar_url": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80",
+      "resume_url": null,
+      "date_of_birth": "1996-03-21",
+      "gender": "Male",
+      "marital_status": "Single",
+      "nationality": "Indian",
+      "residential_address": "15/A, 12th Main, BTM Layout 2nd Stage, Bangalore",
+      "personal_email": "bob.wilson.work@gmail.com",
+      "date_of_joining": "2023-03-01",
+      "bank_name": "Kotak Mahindra Bank",
+      "bank_account_number": "431200567890",
+      "bank_ifsc_code": "KKBK0000234",
+      "pan_number": "EFGHI5678J",
+      "uan_number": "100902345682",
+      "is_active": true,
+      "created_at": "2026-08-22T06:16:35.280Z"
+    },
+    {
+      "id": "bcffafe1-7a01-4550-9c9d-de8624006c3c",
+      "user_id": "79560375-95c9-40cb-8d74-2e81ec68fc3e",
+      "employee_code": "EMP-006",
+      "first_name": "Alice",
+      "last_name": "Wong",
+      "work_email": "alice.wong@odooindia.com",
+      "work_mobile": null,
+      "company_name": "Odoo India",
+      "department_id": null,
+      "designation_id": null,
+      "manager_id": null,
+      "work_location": "Bangalore, India",
+      "avatar_url": null,
+      "resume_url": null,
+      "date_of_birth": null,
+      "gender": null,
+      "marital_status": null,
+      "nationality": "Indian",
+      "residential_address": null,
+      "personal_email": null,
+      "date_of_joining": "2026-08-22",
+      "bank_name": null,
+      "bank_account_number": null,
+      "bank_ifsc_code": null,
+      "pan_number": null,
+      "uan_number": null,
+      "is_active": true,
+      "created_at": "2026-08-22T06:35:55.847Z",
+      "updated_at": "2026-08-22T06:35:55.847Z"
+    }
+  ],
+  "leave_types": [
+    {
+      "id": "5b44144a-27ca-4036-b820-c0055dcaccdf",
+      "name": "Paid Time Off",
+      "code": "PTO",
+      "default_days_per_year": 24,
+      "is_paid": true,
+      "requires_attachment": false,
+      "color_code": "#22c55e"
+    },
+    {
+      "id": "506b2f8d-625d-41d8-8c1c-092c799ece3d",
+      "name": "Sick Leave",
+      "code": "SICK",
+      "default_days_per_year": 7,
+      "is_paid": true,
+      "requires_attachment": true,
+      "color_code": "#ef4444"
+    },
+    {
+      "id": "f2b948f9-58fe-46d4-b5f8-71cd374ea268",
+      "name": "Unpaid Leaves",
+      "code": "UNPAID",
+      "default_days_per_year": 0,
+      "is_paid": false,
+      "requires_attachment": false,
+      "color_code": "#64748b"
+    }
+  ],
+  "leave_balances": [
+    {
+      "id": "8f1fec7c-782b-4733-a4c6-07af259aafbe",
+      "employee_id": "12484312-3c39-49e7-8c71-733473c29173",
+      "leave_type_id": "5b44144a-27ca-4036-b820-c0055dcaccdf",
+      "year": 2026,
+      "total_allocated": 24,
+      "used_days": 4,
+      "pending_days": 0,
+      "updated_at": "2026-08-22T07:06:19.068Z"
+    },
+    {
+      "id": "f8cbe917-60f8-475d-9fc1-43ea4e5d3038",
+      "employee_id": "12484312-3c39-49e7-8c71-733473c29173",
+      "leave_type_id": "506b2f8d-625d-41d8-8c1c-092c799ece3d",
+      "year": 2026,
+      "total_allocated": 7,
+      "used_days": 0,
+      "pending_days": 0
+    },
+    {
+      "id": "157a9bf3-09a0-4af3-b93a-4a74d545e4fd",
+      "employee_id": "12484312-3c39-49e7-8c71-733473c29173",
+      "leave_type_id": "f2b948f9-58fe-46d4-b5f8-71cd374ea268",
+      "year": 2026,
+      "total_allocated": 0,
+      "used_days": 0,
+      "pending_days": 0
+    },
+    {
+      "id": "aa6d5010-58d6-4ef7-b0d6-9c8731452bd2",
+      "employee_id": "a1907249-43b4-48e3-bb0b-e543c4a60a1e",
+      "leave_type_id": "5b44144a-27ca-4036-b820-c0055dcaccdf",
+      "year": 2026,
+      "total_allocated": 24,
+      "used_days": 4,
+      "pending_days": 0
+    },
+    {
+      "id": "1443161e-0a6a-4531-8c57-d56d1525305e",
+      "employee_id": "a1907249-43b4-48e3-bb0b-e543c4a60a1e",
+      "leave_type_id": "506b2f8d-625d-41d8-8c1c-092c799ece3d",
+      "year": 2026,
+      "total_allocated": 7,
+      "used_days": 2,
+      "pending_days": 0
+    },
+    {
+      "id": "a93dcc40-fafd-4ee7-983b-5b65ce1ee6ec",
+      "employee_id": "a1907249-43b4-48e3-bb0b-e543c4a60a1e",
+      "leave_type_id": "f2b948f9-58fe-46d4-b5f8-71cd374ea268",
+      "year": 2026,
+      "total_allocated": 0,
+      "used_days": 0,
+      "pending_days": 0
+    },
+    {
+      "id": "c255c59d-06d8-4588-8e11-6ca6337d7628",
+      "employee_id": "63332c27-f47f-45d5-a1c5-8f0285b4a586",
+      "leave_type_id": "5b44144a-27ca-4036-b820-c0055dcaccdf",
+      "year": 2026,
+      "total_allocated": 24,
+      "used_days": 0,
+      "pending_days": 0
+    },
+    {
+      "id": "a2397455-27d6-4d88-add9-2d4b2eeb61e6",
+      "employee_id": "63332c27-f47f-45d5-a1c5-8f0285b4a586",
+      "leave_type_id": "506b2f8d-625d-41d8-8c1c-092c799ece3d",
+      "year": 2026,
+      "total_allocated": 7,
+      "used_days": 0,
+      "pending_days": 0
+    },
+    {
+      "id": "5334b24d-ddf0-4c99-ae9e-6dfab5b28782",
+      "employee_id": "63332c27-f47f-45d5-a1c5-8f0285b4a586",
+      "leave_type_id": "f2b948f9-58fe-46d4-b5f8-71cd374ea268",
+      "year": 2026,
+      "total_allocated": 0,
+      "used_days": 0,
+      "pending_days": 0
+    },
+    {
+      "id": "11be4c68-707d-4f81-aa4c-fcb342aab9c0",
+      "employee_id": "bcffafe1-7a01-4550-9c9d-de8624006c3c",
+      "leave_type_id": "5b44144a-27ca-4036-b820-c0055dcaccdf",
+      "year": 2026,
+      "total_allocated": 24,
+      "used_days": 0,
+      "pending_days": 0,
+      "created_at": "2026-08-22T06:35:55.847Z",
+      "updated_at": "2026-08-22T06:35:55.847Z"
+    },
+    {
+      "id": "62c768f1-b2a5-4610-9ece-1354aa3bd69d",
+      "employee_id": "bcffafe1-7a01-4550-9c9d-de8624006c3c",
+      "leave_type_id": "506b2f8d-625d-41d8-8c1c-092c799ece3d",
+      "year": 2026,
+      "total_allocated": 7,
+      "used_days": 0,
+      "pending_days": 0,
+      "created_at": "2026-08-22T06:35:55.847Z",
+      "updated_at": "2026-08-22T06:35:55.847Z"
+    },
+    {
+      "id": "aa5aaf8a-2aee-45a2-b354-1b2e14d78d84",
+      "employee_id": "bcffafe1-7a01-4550-9c9d-de8624006c3c",
+      "leave_type_id": "f2b948f9-58fe-46d4-b5f8-71cd374ea268",
+      "year": 2026,
+      "total_allocated": 0,
+      "used_days": 0,
+      "pending_days": 0,
+      "created_at": "2026-08-22T06:35:55.847Z",
+      "updated_at": "2026-08-22T06:35:55.847Z"
+    }
+  ],
+  "leave_requests": [
+    {
+      "id": "eafaa595-5c5b-4bcd-989c-0b1e5158e6a7",
+      "employee_id": "a1907249-43b4-48e3-bb0b-e543c4a60a1e",
+      "leave_type_id": "5b44144a-27ca-4036-b820-c0055dcaccdf",
+      "start_date": "2026-08-22",
+      "end_date": "2026-08-22",
+      "requested_days": 1,
+      "reason": "Personal family emergency",
+      "attachment_url": null,
+      "status": "APPROVED",
+      "rejection_reason": null,
+      "action_by": "85640ae7-0f50-48aa-8a79-5ffecb49d859",
+      "action_at": "2026-08-22T06:16:35.280Z",
+      "created_at": "2026-08-22T06:16:35.280Z"
+    },
+    {
+      "id": "2f66fa40-a02a-4aae-94c4-214a345164a3",
+      "employee_id": "12484312-3c39-49e7-8c71-733473c29173",
+      "leave_type_id": "5b44144a-27ca-4036-b820-c0055dcaccdf",
+      "start_date": "2026-09-07",
+      "end_date": "2026-09-08",
+      "requested_days": 2,
+      "reason": "Personal vacation days",
+      "attachment_url": null,
+      "status": "APPROVED",
+      "rejection_reason": null,
+      "action_by": "85640ae7-0f50-48aa-8a79-5ffecb49d859",
+      "action_at": "2026-08-22T07:06:19.068Z",
+      "created_at": "2026-08-22T07:06:18.878Z",
+      "updated_at": "2026-08-22T07:06:19.068Z"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "4a644ba8-8161-4d68-819a-afd0eef1ac79",
+      "employee_id": "12484312-3c39-49e7-8c71-733473c29173",
+      "date": "2026-08-22",
+      "check_in": "2026-08-22T04:00:00.000Z",
+      "check_out": "2026-08-22T07:00:40.163Z",
+      "work_hours": 3.01,
+      "extra_hours": 0,
+      "status": "PRESENT",
+      "created_at": "2026-08-22T06:16:35.281Z",
+      "updated_at": "2026-08-22T07:00:40.163Z"
+    }
+  ],
+  "holidays": [
+    {
+      "id": "77ecf698-bea5-4713-baf0-89909a8d4702",
+      "name": "New Year Day",
+      "date": "2026-01-01",
+      "is_optional": false
+    },
+    {
+      "id": "491d1da6-40b8-458c-9d93-a1fdc1635f88",
+      "name": "Republic Day",
+      "date": "2026-01-26",
+      "is_optional": false
+    },
+    {
+      "id": "085bd5f7-c3f1-4e0e-a496-d21b69f92f01",
+      "name": "Labor Day",
+      "date": "2026-05-01",
+      "is_optional": false
+    },
+    {
+      "id": "e2ccdd0f-329c-4083-94b5-225217cb1591",
+      "name": "Independence Day",
+      "date": "2026-08-15",
+      "is_optional": false
+    },
+    {
+      "id": "82d054ad-2d4a-44da-b247-1cbf599696a7",
+      "name": "Gandhi Jayanti",
+      "date": "2026-10-02",
+      "is_optional": false
+    },
+    {
+      "id": "803e2608-c6e7-46ee-8915-421d82fb7656",
+      "name": "Diwali",
+      "date": "2026-11-08",
+      "is_optional": false
+    },
+    {
+      "id": "2466626d-59f4-4506-963e-0b7b2e968bfb",
+      "name": "Christmas",
+      "date": "2026-12-25",
+      "is_optional": false
+    }
+  ],
+  "salary_structures": [
+    {
+      "id": "5a1a584a-2e48-4b8d-9372-e5760381bd6f",
+      "employee_id": "12484312-3c39-49e7-8c71-733473c29173",
+      "wage_type": "Fixed Wage",
+      "monthly_wage": 50000,
+      "yearly_wage": 600000,
+      "pf_rate": 12,
+      "professional_tax": 200,
+      "tds_percentage": 5,
+      "effective_from": "2022-05-01",
+      "updated_at": "2026-08-22T06:48:31.462Z"
+    }
+  ],
+  "salary_components": [
+    {
+      "id": "1a5a1a6f-7ebe-4476-b34b-05749195eae9",
+      "salary_structure_id": "5a1a584a-2e48-4b8d-9372-e5760381bd6f",
+      "name": "Basic Salary",
+      "calculation_type": "PERCENTAGE",
+      "percentage_value": 50,
+      "percentage_base": "MONTHLY_WAGE",
+      "fixed_amount": null,
+      "calculated_amount": 0,
+      "is_taxable": true
+    },
+    {
+      "id": "ef4f4c3e-825e-4316-bb75-8b680a198a16",
+      "salary_structure_id": "5a1a584a-2e48-4b8d-9372-e5760381bd6f",
+      "name": "House Rent Allowance",
+      "calculation_type": "PERCENTAGE",
+      "percentage_value": 50,
+      "percentage_base": "BASIC_SALARY",
+      "fixed_amount": null,
+      "calculated_amount": 0,
+      "is_taxable": true
+    },
+    {
+      "id": "78173fc9-c911-49f7-affe-69acec238def",
+      "salary_structure_id": "5a1a584a-2e48-4b8d-9372-e5760381bd6f",
+      "name": "Standard Allowance",
+      "calculation_type": "FIXED",
+      "percentage_value": null,
+      "percentage_base": null,
+      "fixed_amount": 3500,
+      "calculated_amount": 0,
+      "is_taxable": true
+    }
+  ],
+  "payroll": [
+    {
+      "id": "a517f11f-b215-46ea-99be-bc9f8e9b9138",
+      "employee_id": "12484312-3c39-49e7-8c71-733473c29173",
+      "month": 8,
+      "year": 2026,
+      "total_working_days": 21,
+      "payable_days": 1,
+      "unpaid_leave_days": 0,
+      "gross_salary": 0,
+      "pf_deduction": 285.71,
+      "pt_deduction": 9.52,
+      "tax_deduction": 0,
+      "other_deductions": 0,
+      "net_salary": -295.23,
+      "payment_status": "PAID",
+      "payment_date": "2026-08-22",
+      "created_at": "2026-08-22T07:09:36.114Z",
+      "updated_at": "2026-08-22T07:09:36.335Z"
+    }
+  ],
+  "payroll_items": [
+    {
+      "id": "2fdc9d4c-24f1-492a-aa67-241a186f707c",
+      "payroll_id": "a517f11f-b215-46ea-99be-bc9f8e9b9138",
+      "component_name": "Basic Salary",
+      "item_type": "EARNING",
+      "amount": 0
+    },
+    {
+      "id": "de2a8fd9-41bd-4437-aa5d-df2e983b244f",
+      "payroll_id": "a517f11f-b215-46ea-99be-bc9f8e9b9138",
+      "component_name": "House Rent Allowance",
+      "item_type": "EARNING",
+      "amount": 0
+    },
+    {
+      "id": "0f7e6372-7099-4ec9-9444-6114324da5fb",
+      "payroll_id": "a517f11f-b215-46ea-99be-bc9f8e9b9138",
+      "component_name": "Standard Allowance",
+      "item_type": "EARNING",
+      "amount": 0
+    },
+    {
+      "id": "c13caa43-2004-4d38-865b-fff87aa57384",
+      "payroll_id": "a517f11f-b215-46ea-99be-bc9f8e9b9138",
+      "component_name": "Provident Fund (PF)",
+      "item_type": "DEDUCTION",
+      "amount": 285.71
+    },
+    {
+      "id": "01034662-6e50-42e6-a260-f47ac944d016",
+      "payroll_id": "a517f11f-b215-46ea-99be-bc9f8e9b9138",
+      "component_name": "Professional Tax (PT)",
+      "item_type": "DEDUCTION",
+      "amount": 9.52
+    }
+  ],
+  "documents": [],
+  "notifications": [
+    {
+      "id": "4d9d4711-6bd9-4db6-b5eb-4a6b16a3448c",
+      "user_id": "189e0af6-b8ad-486c-aa5c-73b74375f42b",
+      "title": "Welcome to Odoo India HRMS",
+      "message": "Your employee profile has been set up successfully.",
+      "type": "INFO",
+      "is_read": false,
+      "link": "/home",
+      "created_at": "2026-08-22T06:16:35.281Z"
+    },
+    {
+      "id": "a77b9c3b-00ba-48c7-9f4d-3910a3f9b216",
+      "user_id": "79560375-95c9-40cb-8d74-2e81ec68fc3e",
+      "title": "Welcome to Odoo India HRMS!",
+      "message": "Your employee account has been created. Your Login ID is: OIALWO20260001. Please change your temporary password on first login.",
+      "type": "INFO",
+      "is_read": false,
+      "link": "/home",
+      "created_at": "2026-08-22T06:35:55.847Z"
+    },
+    {
+      "id": "5958ee23-9ee9-4320-8a0b-67e2b02a2a87",
+      "user_id": "189e0af6-b8ad-486c-aa5c-73b74375f42b",
+      "title": "Leave Request Approved ✅",
+      "message": "Your Paid Time Off request from 2026-09-07 to 2026-09-08 (2 days) has been approved.",
+      "type": "SUCCESS",
+      "is_read": true,
+      "link": "/employee/time-off",
+      "created_at": "2026-08-22T07:06:19.068Z"
+    }
+  ]
+}
